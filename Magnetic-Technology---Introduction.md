@@ -9,6 +9,8 @@ _Unit:_
 Magnetic has the size, we need to have a unit to measure it.
 In this Mod in.
 Representatives of the magnetic force unit size is: MP
+
+
 _Magnetic Flux:_
 When we are not bound to the ordinary magnetic, you will find a method of magnetic energy is converted to magnetic Flux was born!
 It also has the size, so it's units are: MF
