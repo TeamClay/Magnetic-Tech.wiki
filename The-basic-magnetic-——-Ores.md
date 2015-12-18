@@ -40,3 +40,11 @@ For the manufacture of advanced alloys to produce advanced magnet
 Need diamond pickaxe
 
 
+**Septum Magnet Iron ore:**
+
+
+Generated in the y-axis of 55 or lower in the underground. Loot minerals.
+
+Magnetic base material machines
+
+Need stone pickaxe
